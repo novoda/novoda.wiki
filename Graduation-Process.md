@@ -5,6 +5,7 @@ A repository will be considered for graduation to its own repository when the fo
 * Issue template
 * PR template
 * Project guideline template
+* Technical Data Questionaire
 * Have an active maintainer (See `demoting repositories` for violations)
 
 ### Additionally individual repositories should have:

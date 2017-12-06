@@ -4,7 +4,7 @@
 ## Templates
 [Release Process](https://github.com/novoda/novoda/wiki/Version-Release-Template)
 
-[Technical Data Questionnaire](https://github.com/novoda/novoda/wiki/Technical-Data-Questionaire-Template)
+[Technical Data Questionnaire](https://github.com/novoda/novoda/wiki/Technical-Data-Questionnaire-Template)
 
 
 

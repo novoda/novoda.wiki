@@ -6,5 +6,9 @@
 
 [Technical Data Questionnaire](https://github.com/novoda/novoda/wiki/Technical-Data-Questionnaire-Template)
 
+## CI
+[Add to Open Source Tab](https://github.com/novoda/novoda/wiki/Add-to-Open-Source-Tab)
+
+
 
 

@@ -1,4 +1,4 @@
-Follow these steps to add a repository to the open source tab in Jenkins. Head to the Novoda [ci](https://ci.novoda.com/).
+Follow these steps to add a repository to the open source tab in Jenkins. Head to the Novoda [CI](https://ci.novoda.com/).
 
 [[images/open_source_tab.png]]
 

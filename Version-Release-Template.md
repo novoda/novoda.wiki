@@ -19,7 +19,7 @@ new version is present.
 
 ### Publish a Release
 
-[[images/release_tag.png]]
+[[images/release_publish.png]]
 
 **Tag version:** Follows the version added in the project `build.gradle` file prefixed with a `v` 
 

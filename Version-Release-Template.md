@@ -11,7 +11,7 @@ This form, `0.9.1` is known as **Semantic Versioning** and is structured as `maj
 Now that a release tag has been created on GitHub we need to head to the Novoda CI. The release job needs
 to be run manually with the `DRY_RUN` parameter unchecked.
 
-[[images/release_parameters.png]]
+[[images/release_build_parameters.png]]
 
 ### Head to Bintray
 After the build has completed on the Novoda CI we head to [bintray](https://bintray.com/novoda/) to make sure that the

@@ -3,10 +3,6 @@
 
 > Development of a plugin system for open source applications that require private keys and configs to be ran but these should not be shared in public locations. for example an analytics library that needs a key to login to the system but not all people should access to this key. The project focuses on making the possibility of adding private information as seamless as possible, so that the projects can be used simply but not expose information. This offers features not available currently on the market and although other variations of this technique are possible they do not make the solution quite as easy.
 
-### Roughly when did the work start & finish and range of Novodans working on it at any one time? 
-
-> June 2016 - Ongoing between 4 and 6 Developers – comprising 
-
 
 ### What platforms and tools did you use to make it? (encouraged to  namedrop components/languages/databases etc)
  

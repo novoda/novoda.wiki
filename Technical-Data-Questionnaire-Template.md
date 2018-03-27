@@ -10,7 +10,7 @@
 
 ### Describe, in detail, the technical challenges faced (specifically what development required more than routine techniques) and what was engineered to overcome them? 
 
-It is really important to discuss the iterative journey to explain at each stage of production what was engineered.
+It is really important to discuss the iterative journey to explain at each stage of production (each release) what was engineered. 
 
 Write this as if you are explaining the challenges to a technical colleague.
  
